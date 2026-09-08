@@ -1,5 +1,7 @@
 # DIKWP-RECLAIM90
 
+Created by Yucong Duan (段玉聪).
+
 Evidence-Based Anti-Stigmatization, Reputation Restoration and Value Return System.
 
 The system separates verified facts, reasonable inference, first-person testimony, and specific allegations. It does not automatically diagnose motive/personality or produce a persecution, infringement, stigma, or truth score.
